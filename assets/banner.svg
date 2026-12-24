@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Anoop — Developer profile</title><desc id="desc">Dark cyberpunk header with cyan and purple circuits.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070916"/><stop offset=".54" stop-color="#15102B"/><stop offset="1" stop-color="#210F35"/></linearGradient>
+    <linearGradient id="neon"><stop stop-color="#00D9FF"/><stop offset="1" stop-color="#BD66FF"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#8262AF" stroke-opacity=".12"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#822DDB" stop-opacity=".25"/><stop offset="1" stop-color="#822DDB" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="17" fill="none" stroke="#643795" stroke-width="2"/>
+  <rect x="15" y="15" width="1170" height="310" rx="10" fill="url(#grid)"/>
+  <ellipse cx="600" cy="170" rx="480" ry="155" fill="url(#glow)"/>
+  <g fill="none" stroke-width="2" stroke-linecap="round">
+    <path d="M0 82H116L151 117H240M0 105H92L130 143H183M0 254H128L160 222H236M0 280H84L128 236" stroke="#00D9FF" opacity=".65"/>
+    <path d="M1200 82H1084L1049 117H960M1200 105H1108L1070 143H1017M1200 254H1072L1040 222H964M1200 280H1116L1072 236" stroke="#BD66FF" opacity=".75"/>
+    <path d="M34 61V34H61M1139 34H1166V61M34 279V306H61M1139 306H1166V279" stroke="url(#neon)" stroke-width="3"/>
+  </g>
+  <g fill="#00D9FF"><circle cx="240" cy="117" r="4"/><circle cx="183" cy="143" r="3"/><circle cx="236" cy="222" r="4"/></g>
+  <g fill="#BD66FF"><circle cx="960" cy="117" r="4"/><circle cx="1017" cy="143" r="3"/><circle cx="964" cy="222" r="4"/></g>
+  <g text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace">
+    <text x="600" y="78" fill="#A7A1C4" font-size="17" letter-spacing="4">// DEVELOPER TERMINAL</text>
+    <text x="600" y="174" fill="url(#neon)" font-size="96" font-weight="700" letter-spacing="14">ANOOP</text>
+    <path d="M340 193H860" stroke="url(#neon)" stroke-width="2"/>
+    <text x="600" y="229" fill="#EAE6FF" font-size="23" letter-spacing="3">SOFTWARE DEVELOPMENT</text>
+    <text x="600" y="264" fill="#BEB3DF" font-size="17" letter-spacing="1">JAVA BACKEND  /  DSA  /  EXPLORING AI</text>
+    <text x="600" y="302" fill="#00D9FF" font-size="13" letter-spacing="3">STATUS: LEARNING &amp; BUILDING</text>
+  </g>
+</svg>
