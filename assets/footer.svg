@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100" role="img" aria-label="End of transmission — keep building">
-  <defs><linearGradient id="g"><stop stop-color="#00D9FF"/><stop offset="1" stop-color="#BD66FF"/></linearGradient></defs>
-  <rect x="1" y="1" width="1198" height="98" rx="14" fill="#100C20" stroke="#663399" stroke-width="2"/>
-  <path d="M35 50H245L265 35H315M885 35H935L955 50H1165" fill="none" stroke="url(#g)" stroke-width="2"/>
-  <text x="600" y="46" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="23" font-weight="700" fill="url(#g)">END OF TRANSMISSION</text>
-  <text x="600" y="70" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="14" letter-spacing="3" fill="#BEB3DF">KEEP BUILDING.</text>
-</svg>

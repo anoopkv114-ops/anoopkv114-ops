@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="100" viewBox="0 0 495 100" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub Stats</title><desc id="desc">Awaiting the first statistics workflow run.</desc>
+  <rect width="495" height="100" rx="6" fill="#0d1117"/>
+  <text x="24" y="37" font-family="Arial,sans-serif" font-size="18" font-weight="600" fill="#58a6ff">GitHub Stats</text>
+  <text x="24" y="67" font-family="Arial,sans-serif" font-size="13" fill="#c9d1d9">Statistics will appear after the first workflow run.</text>
+</svg>
