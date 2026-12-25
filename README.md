@@ -12,13 +12,14 @@
 
 ## About Me
 
-I'm a Computer Science undergraduate (2025–2029) interested in software development, backend systems and problem-solving. I mainly work with Java, C++ and JavaScript, and I'm currently learning to build backend applications with Spring Boot.
+I'm a Software Developer and Computer Science & Engineering undergraduate (2025–2029) with a focus on backend development, full-stack applications and algorithmic problem-solving.
 
-- Practising data structures and algorithms in C++.
-- Building web applications and learning REST API development.
-- Exploring AI fundamentals and open-source development.
-- Previously a Web Developer Intern at KP Smart IT Solutions (May–June 2026).
-
+- Developing backend applications using Java, Spring Boot and REST APIs.
+- Building full-stack web applications with modern technologies.
+- Practising Data Structures and Algorithms in C++.
+- Exploring Artificial Intelligence and open-source development.
+- Former Web Developer Intern at **KP Smart IT Solutions** (May–June 2026).
+- Open to software development internships and open-source collaborations.
 ---
 
 ## Tech Stack
@@ -29,10 +30,22 @@ I'm a Computer Science undergraduate (2025–2029) interested in software develo
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS3" />
-  <h3>Backend</h3>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&amp;logo=hibernate&amp;logoColor=white" alt="Hibernate" />
-  <img src="https://img.shields.io/badge/JDBC-30363D?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="JDBC" />
+  <h3 align="center">Backend</h3>
+  <p align="center">
+  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Spring_MVC-438C32?style=for-the-badge&logo=spring&logoColor=white" alt="Spring MVC" />
+  <img src="https://img.shields.io/badge/Spring_Data_JPA-4D9136?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Data JPA" />
+  <img src="https://img.shields.io/badge/Spring_Security-367B36?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
+  </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate" />
+  <img src="https://img.shields.io/badge/JDBC-30363D?style=for-the-badge&logo=openjdk&logoColor=white" alt="JDBC" />
+  <img src="https://img.shields.io/badge/Java_Servlets-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java Servlets" />
+  <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white" alt="Thymeleaf" />
+  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge" alt="REST API" />
+  <img src="https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black" alt="Apache Tomcat" />
+</p>
   <h3>Languages</h3>
   <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++" />
@@ -42,14 +55,17 @@ I'm a Computer Science undergraduate (2025–2029) interested in software develo
   <h3>Databases</h3>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" />
-  <h3>Tools</h3>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&amp;logo=apachemaven&amp;logoColor=white" alt="Maven" />
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&amp;logo=intellijidea&amp;logoColor=white" alt="IntelliJ IDEA" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" alt="VS Code" />
-</div>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" /> 
+  <h3 align="center">Developer Tools & IDEs</h3>
+  <p align="center">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
+  <img src="https://img.shields.io/badge/Eclipse_IDE-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white" alt="Eclipse IDE" />
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  </p>
+
 
 ---
 
